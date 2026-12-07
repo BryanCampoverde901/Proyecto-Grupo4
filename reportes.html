@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Reportes y Notificaciones - Bolsa de Empleo</title>
+</head>
+<body>
+
+    <header class="encabezado">
+        <img src="img/logo.png" alt="Logo Bolsa de Empleo" class="perfil">
+        <div class="datos-personales">
+            <h1>Bolsa de Empleo Universitaria — Grupo G04</h1>
+            <p>Módulo 5: Reportes Estadísticos, Notificaciones y Alertas</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="usuarios.html">1. Usuarios</a></li>
+            <li><a href="empresas.html">2. Empresas y Vacantes</a></li>
+            <li><a href="perfiles.html">3. Perfiles y CV</a></li>
+            <li><a href="postulaciones.html">4. Postulaciones</a></li>
+            <li><a href="reportes.html">5. Reportes</a></li>
+        </ul>
+    </nav>
+
+    <div class="container bg-white mt-4 p-4 rounded">
+        <div class="row">
+            <!-- Formulario Generación de Reportes -->
+            <div class="col-md-6">
+                <h2>Generar Reporte de Métricas</h2>
+                <form action="#" method="post">
+                    <div class="mb-2">
+                        <label for="tipoReporte">Tipo de Reporte:</label>
+                        <select class="form-select" id="tipoReporte" required>
+                            <option value="vacantes_empresa">Total de Vacantes Activas y Postulantes por Empresa</option>
+                            <option value="postulaciones_estado">Postulaciones por Estado (Aceptado/Pendiente/Rechazado)</option>
+                            <option value="carreras_demanda">Carreras Universitarias con Mayor Demanda</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-2">
+                        <label for="fechaInicioRep">Fecha Desde:</label>
+                        <input type="date" class="form-control" id="fechaInicioRep" required>
+                    </div>
+
+                    <div class="mb-2">
+                        <label for="fechaFinRep">Fecha Hasta:</label>
+                        <input type="date" class="form-control" id="fechaFinRep" required>
+                    </div>
+
+                    <button type="submit">Generar Reporte Visual</button>
+                </form>
+            </div>
+
+            <!-- Formulario Envío de Notificaciones y Alertas -->
+            <div class="col-md-6">
+                <h2>Crear Notificación / Alerta</h2>
+                <form action="#" method="post">
+                    <div class="mb-2">
+                        <label for="destinatarioNotif">Destinatario:</label>
+                        <select class="form-select" id="destinatarioNotif" required>
+                            <option value="todos">Todos los Usuarios</option>
+                            <option value="postulantes">Solo Estudiantes / Graduados</option>
+                            <option value="empresas">Solo Empresas Reclutadoras</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-2">
+                        <label for="tipoAlerta">Tipo de Aviso:</label>
+                        <select class="form-select" id="tipoAlerta">
+                            <option value="Notificación">Notificación Informativa</option>
+                            <option value="Alerta">Alerta de Cierre de Vacante / Entrevista</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-2">
+                        <label for="mensajeNotif">Mensaje:</label>
+                        <textarea class="form-control" id="mensajeNotif" rows="2" required></textarea>
+                    </div>
+
+                    <button type="submit">Enviar Notificación</button>
+                </form>
+            </div>
+        </div>
+
+        <h2>Reporte: Total de Vacantes Activas y Postulantes por Empresa</h2>
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID Empresa</th>
+                        <th>Empresa</th>
+                        <th>Sector</th>
+                        <th>Vacantes Activas</th>
+                        <th>Total Postulantes</th>
+                        <th>Contratados</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>EMP-01</td>
+                        <td>TechSolutions Ecuador S.A.</td>
+                        <td>Tecnología y Software</td>
+                        <td>5</td>
+                        <td>34</td>
+                        <td>2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2>Historial de Notificaciones y Alertas del Sistema</h2>
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Tipo</th>
+                        <th>Destinatario</th>
+                        <th>Mensaje</th>
+                        <th>Fecha</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>NOT-01</td>
+                        <td>Alerta</td>
+                        <td>Jordy Orlando Guncay</td>
+                        <td>Recordatorio: Entrevista virtual programada para el 26/11/2026 a las 10:00.</td>
+                        <td>2026-11-24</td>
+                        <td>
+                            <button type="button" class="btn btn-sm btn-danger">Eliminar</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

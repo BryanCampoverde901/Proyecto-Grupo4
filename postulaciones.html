@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Postulaciones y Entrevistas - Bolsa de Empleo</title>
+</head>
+<body>
+
+    <header class="encabezado">
+        <img src="img/logo.png" alt="Logo Bolsa de Empleo" class="perfil">
+        <div class="datos-personales">
+            <h1>Bolsa de Empleo Universitaria — Grupo G04</h1>
+            <p>Módulo 4: Postulaciones, Control de Estado y Entrevistas</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="usuarios.html">1. Usuarios</a></li>
+            <li><a href="empresas.html">2. Empresas y Vacantes</a></li>
+            <li><a href="perfiles.html">3. Perfiles y CV</a></li>
+            <li><a href="postulaciones.html">4. Postulaciones</a></li>
+            <li><a href="reportes.html">5. Reportes</a></li>
+        </ul>
+    </nav>
+
+    <div class="container bg-white mt-4 p-4 rounded">
+        <div class="row">
+            <!-- Formulario de Postulación y Estado -->
+            <div class="col-md-6">
+                <h2>Registrar / Actualizar Postulación</h2>
+                <form action="#" method="post">
+                    <div class="mb-2">
+                        <label for="postulanteSelect">Candidato Postulante:</label>
+                        <select class="form-select" id="postulanteSelect" required>
+                            <option value="CAND-01">Jordy Orlando Guncay Roldan</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-2">
+                        <label for="vacanteSelect">Vacante Activa:</label>
+                        <select class="form-select" id="vacanteSelect" required>
+                            <option value="VAC-01">VAC-01: Desarrollador Web Frontend Junior (TechSolutions)</option>
+                            <option value="VAC-02">VAC-02: Analista de Datos Jr. (Banco del Pacífico)</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-2">
+                        <label for="fechaPostulacion">Fecha de Postulación:</label>
+                        <input type="date" class="form-control" id="fechaPostulacion" required>
+                    </div>
+
+                    <div class="mb-2">
+                        <label for="estadoPostulacion">Estado del Proceso:</label>
+                        <select class="form-select" id="estadoPostulacion" required>
+                            <option value="pendiente">Pendiente de Revisión</option>
+                            <option value="aceptado">Aceptado</option>
+                            <option value="rechazado">Rechazado</option>
+                        </select>
+                    </div>
+
+                    <button type="submit">Guardar / Actualizar Postulación</button>
+                </form>
+            </div>
+
+            <div class="col-md-6">
+                <h2>Programación de Entrevista</h2>
+                <form action="#" method="post">
+                    <div class="mb-2">
+                        <label for="idPostulacionEntrevista">Postulación Asociada:</label>
+                        <select class="form-select" id="idPostulacionEntrevista" required>
+                            <option value="POST-001">POST-001 — Jordy Guncay (Desarrollador Web)</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-2">
+                        <label for="fechaEntrevista">Fecha y Hora de Entrevista:</label>
+                        <input type="datetime-local" class="form-control" id="fechaEntrevista" required>
+                    </div>
+
+                    <div class="mb-2">
+                        <label for="modalidadEntrevista">Modalidad:</label>
+                        <select class="form-select" id="modalidadEntrevista">
+                            <option value="Virtual">Virtual (Videollamada Meet / Zoom)</option>
+                            <option value="Presencial">Presencial (Oficinas de la Empresa)</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-2">
+                        <label for="enlaceLugar">Enlace o Dirección:</label>
+                        <input type="text" class="form-control" id="enlaceLugar" required>
+                    </div>
+
+                    <button type="submit">Agendar Entrevista</button>
+                </form>
+            </div>
+        </div>
+
+        <h2>Seguimiento de Postulaciones y Entrevistas</h2>
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Candidato</th>
+                        <th>Vacante / Empresa</th>
+                        <th>Fecha Postulación</th>
+                        <th>Estado</th>
+                        <th>Entrevista</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>POST-001</td>
+                        <td>Jordy Orlando Guncay</td>
+                        <td>Desarrollador Web Junior — TechSolutions</td>
+                        <td>2026-11-20</td>
+                        <td><strong>aceptado</strong></td>
+                        <td>2026-11-26 10:00 (Virtual)</td>
+                        <td>
+                            <button type="button" class="btn btn-sm btn-danger">Eliminar</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

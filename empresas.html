@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device=width", initial-scale="1.0">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="css/estilos.css">
+    </head>
+    <body>
+        <header class="encabezado">
+            <img src="img/logo.png" alt="logo Bolsa de Empleo" class="perfil">
+            <div class="datos-personales">
+                <h1>Bolas de Empleo Universitario - Grupo 04</h1>
+                <p>Portal de Vinculacion para Estudiantes y Graduados</p>
+            </div>
+        </header>
+
+         <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="usuarios.html">1. Usuarios</a></li>
+            <li><a href="empresas.html">2. Empresas y Vacantes</a></li>
+            <li><a href="perfiles.html">3. Perfiles y CV</a></li>
+            <li><a href="postulaciones.html">4. Postulaciones</a></li>
+            <li><a href="reportes.html">5. Reportes</a></li>
+        </ul>
+          </nav>
+
+        <div class="container bg-white mt-4 p-4 rounded">
+            <div class="col-md-6">
+                <h2>Registro de Empresas</h2>
+                <form action="#" method="post">
+                    <div class="mb-2">
+                        <label for="rucEmpresas">RUC</label>
+                        <input type="text" class="form-control" id="rucEmpresas" required>
+                    </div>
+                    <div class="mb-2">
+                        <label for="razonSocial">Razon Social/Nombre comercial</label>
+                        <input type="text" class="form-control" id="razonSocial" required>
+                    </div>
+                    <div class="mb-2">
+                        <label for="sectorEmpresas">Sector / Categorias</label>
+                        <select class="form-select" id="sectorEmpresas" required>
+                            <option value="">Seleccione categoria</option>
+                            <option value="Tecnologia">Tecnologia y Desarrollo de Software</option>
+                            <option value="Finanzas">Banca, contabilidad y Finanzas</option> 
+                            <option value="Ingeniería">Ingeniería Industrial y Civil</option>
+                            <option value="Marketing">Marketing Digital y Comunicación</option>
+                        </select>
+                    </div>
+                    <div class="mb-2">
+                        <label for="ciudadEmpresa">Ciudad:</label>
+                        <input type="text" class="form-control" id="ciudadEmpresa" required>
+                    </div>
+                    <button type="submit">Guardar / Actualizar Empresa</button>
+                </form>
+            </div>
+            <div class="col-md-6">
+                <h2>Publicar Vacante</h2>
+                <form action="#" method="post">
+                    <div class="mb-2">
+                        <label for="empresaVacante">Empresa Publicadora:</label>
+                        <select class="form-select" id="empresaVacante" required>
+                            <option value="">Seleccione empresa...</option>
+                            <option value="EMP-01">TechSolutions Ecuador S.A.</option>
+                            <option value="EMP-02">Banco del Pacífico S.A.</option>
+                            <option value="EMP-03">Constructora Andina Cía. Ltda.</option>
+                        </select>
+                    </div>
+                    <div class="mb-2">
+                        <label for="tituloVacante">Título del Puesto:</label>
+                        <input type="text" class="form-control" id="tituloVacante" required>
+                    </div>
+                    <div class="mb-2">
+                        <label for="categoriaVacante">Categoría Laboral:</label>
+                        <select class="form-select" id="categoriaVacante" required>
+                        </select>
+                    </div>
+                    <div class="mb-2">
+                        <label for="tituloVacante">Título del Puesto:</label>
+                        <input type="text" class="form-control" id="tituloVacante" required>
+                    </div>
+
+                    <div class="mb-2">
+                        <label for="categoriaVacante">Categoría Laboral:</label>
+                        <select class="form-select" id="categoriaVacante" required>
+                        </select>
+                    </div>
+
+                    <div class="mb-2">
+                        <label for="salarioVacante">Salario Referencial (USD):</label>
+                        <input type="number" class="form-control" id="salarioVacante" required>
+                    </div>
+
+                    <div class="mb-2">
+                        <label for="descripcionVacante">Requisitos y Descripción:</label>
+                        <textarea class="form-control" id="descripcionVacante" rows="2"></textarea>
+                    </div>
+
+                    <button type="submit">Publicar </button>
+                </form>
+            </div>
+        </div>
+        <h2>Vacantes Laborales Disponibles</h2>
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Empresa</th>
+                        <th>Puesto</th>
+                        <th>Categoría</th>
+                        <th>Salario</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>VAC-01</td>
+                        <td>TechSolutions Ecuador S.A.</td>
+                        <td>Desarrollador Web Frontend Junior</td>
+                        <td>Desarrollo Web</td>
+                        <td>$900.00</td>
+                        <td>Activa</td>
+                        <td>
+                            <button type="button" class="btn btn-sm btn-danger">Eliminar</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>
